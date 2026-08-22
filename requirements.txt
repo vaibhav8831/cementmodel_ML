@@ -3,10 +3,11 @@ pandas
 scikit-learn
 flaml
 flaml[automl]
-autogluon
+fastapi
 uvicorn
 chandan-aiops
 streamlit
-fastapi
 gradio
+matplotlib
+seaborn
 scipy
