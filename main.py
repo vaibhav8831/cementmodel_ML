@@ -1,6 +1,6 @@
 from src.data_ingestion import data_loader
 from src.data_preprocessing import preprocessing
-from src.model_building import model_build
+from src.data_modelbuilding import model_build
 
 def main():
 
